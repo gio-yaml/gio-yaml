@@ -14,6 +14,6 @@ Curto muito explorar tecnologia além do jeito tradicional, desmontando coisas, 
 <br><br>
 
 ## 🚀 Stacks
-[![My Skills](https://skillicons.dev/icons?i=mysql,python,javascript,nodejs,postman,git,grafana)](https://skillicons.dev)<br><br>
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,javascript,nodejs,linux,mysql,supabase,arduino)](https://skillicons.dev)<br><br>
 
 
